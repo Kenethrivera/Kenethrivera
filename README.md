@@ -1,21 +1,21 @@
-# Hi there, I'm Keneth James Rivera 👋
+# Hi, I'm Keneth James Rivera 👋
 ### Full-Stack .NET Developer | BSIT Student
 
 I'm a backend-focused developer specializing in C#, .NET frameworks, and relational database architecture. I am passionate about driving seamless user experiences through efficient architecture, utilizing tools like Supabase, HTMX, and AI-driven computer vision models. 
 
 Currently, I am a 3rd-year Information Technology student at the Polytechnic University of the Philippines, and I actively take on freelance client work to build real-world business solutions.
 
-## 🛠️ Tech Stack & Tools
+## Tech Stack & Tools
 * **Backend:** C# .NET (Primary), Python, Java, PHP
 * **Frontend:** Razor Pages, HTML, CSS, JavaScript, Bootstrap 5, HTMX
 * **Databases & Cloud:** SQL, Relational Database Architecture, Supabase, Google Cloud Platform (GCP)
 * **Specialized:** AI Chatbot Integration, Computer Vision (YOLOv8), System Auditing
 
-## 🚀 Current Focus
+## Current Focus
 * **Building:** An end-to-end N-tier financial management system using C# .NET for a private client.
 * **Researching:** Inventory Plus: A smart inventory system with object detection, QR-based data retrieval, and AI-driven demand forecasting (Capstone Project).
 
-## 📫 Connect with me
+## Connect with me
 * **Email:** riverakenethjames@gmail.com
 
 # AI Object Detection for Hardware Tools 🛠️
