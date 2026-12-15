@@ -1,64 +1,51 @@
-# Hi, I'm Keneth James Rivera 👋
-### Full-Stack .NET Developer | BSIT Student
+# Hi, I'm Keneth James E. Rivera 👋
+### Software Developer | BSIT Student (4th Year)
 
-I'm a backend-focused developer specializing in C#, .NET frameworks, and relational database architecture. I am passionate about driving seamless user experiences through efficient architecture, utilizing tools like Supabase, HTMX, and AI-driven computer vision models. 
+I'm a backend-focused software developer experienced in system architecture, cross-platform mobile and web applications, financial management systems, and on-device computer vision solutions. I enjoy building reliable, well-structured software—from relational database schemas and APIs to offline AI inference and clean user interfaces.
 
-Currently, I am a 3rd-year Information Technology student at the Polytechnic University of the Philippines, and I actively take on freelance client work to build real-world business solutions.
+Currently, I am a 4th-year Bachelor of Science in Information Technology student at the **Polytechnic University of the Philippines – Biñan Campus** (5× President's Lister, 1× Dean's Lister), seeking an **IT Internship (OJT) or Junior Software Engineer** opportunity.
+
+---
 
 ## Tech Stack & Tools
-* **Backend:** C# .NET (Primary), Python, Java, PHP
-* **Frontend:** Razor Pages, HTML, CSS, JavaScript, Bootstrap 5, HTMX
-* **Databases & Cloud:** SQL, Relational Database Architecture, Supabase, Google Cloud Platform (GCP)
-* **Specialized:** AI Chatbot Integration, Computer Vision (YOLOv8), System Auditing
+- **Languages:** C#, Dart, Python, PHP, Java, SQL, JavaScript, HTML/CSS
+- **Frameworks & Mobile:** .NET / ASP.NET Core Razor Pages, Flutter, Android WebView, Bootstrap 5, HTMX
+- **Databases & Cloud:** PostgreSQL, MySQL, SQL Server, Supabase, Google Cloud Platform (GCP)
+- **AI & Computer Vision:** YOLOv11, TensorFlow Lite (TFLite), Multimodal Data Annotation & Evaluation
+- **Architecture & Workflow:** System Diagrams (ERD, DFD, UML), REST APIs, Git & GitHub
 
-## Current Focus
-* **Building:** An end-to-end N-tier financial management system using C# .NET for a private client.
-* **Researching:** Inventory Plus: A smart inventory system with object detection, QR-based data retrieval, and AI-driven demand forecasting (Capstone Project).
-
-## Connect with me
-* **Email:** riverakenethjames@gmail.com
-
-# AI Object Detection for Hardware Tools 🛠️
-
-## Overview
-This project is an integrated object detection model specifically designed to identify and classify various hardware tools. It utilizes computer vision techniques and was trained using Google Cloud Platform (GCP).
-
-## Technologies Used
-* **Language:** Python, C#
-* **Computer Vision:** YOLOv8 (Ultralytics)
-* **Cloud Infrastructure:** Google Cloud Platform (GCP)
-
-## Features
-* Real-time object detection of hardware tools.
-* Integrated AI model trained on custom datasets.
-* [Add one more cool thing it does here]
-
+---
 
 ## Featured Projects & Experience
 
-### Church Financial Management System (Freelance Client Work)
-*An end-to-end N-tier financial management system built for Adelina Christian Church and PFC Olivarez.*
-* **Tech:** C# .NET, Razor Pages, SQL, Supabase
-* **Details:** Architected a secure, relational database handling complex parent-child data relationships for voucher distribution. Engineered the Business Logic (BL) and Data Access Layers (DL) to ensure strict financial logic, system auditing, and query optimization, while implementing server-side caching for faster data retrieval.
+### 1. AI Data Annotator & Evaluator (Remote) — *Micro1 AI*
+*Oct 2026 – Present*
+- Execute high-precision AI data annotation, timestamping, and binary classification workflows to evaluate and improve model accuracy.
+- Maintain strict quality assurance standards across multimodal datasets under tight remote delivery timelines.
 
-### Inventory Plus: Smart Inventory System (Capstone - In Progress)
-*An advanced inventory management solution integrating AI and hardware.*
-* **Details:** Designing a system that features Object Detection for item logging, QR-based data retrieval, and AI-driven demand forecasting and recommendation analytics to optimize stock levels.
+### 2. Inventory Plus: Smart Inventory & POS System *(Capstone Project)*
+*Sept 2025 – Nov 2026 | Flutter, Dart, Python, YOLOv11 (TFLite), Supabase*
+- Built a cross-platform mobile and web inventory/POS application featuring real-time stock tracking, automated restock queues, and role-based access control.
+- Deployed an on-device **YOLOv11 (TensorFlow Lite)** computer vision model alongside QR/barcode scanning for offline hardware item recognition with zero cloud latency.
 
-### AI Object Detection for Hardware Tools
-*A computer vision model trained to identify specific hardware tools.*
-* **Tech:** Python, YOLOv8 (Ultralytics), Google Cloud Platform (GCP)
-* **Details:** Built, trained, and deployed an integrated object detection model using custom datasets processed through GCP. 
+### 3. SmartRent: Rental Management & Virtual Try-On System *(IT Elective — Software Architect)*
+*Sept 2026 – Dec 2026 | PERN Stack (PostgreSQL, Express, React, Node.js), TensorFlow.js (MoveNet)*
+- Served as **Software Architect**, authoring the complete system architecture and technical documentation (ERDs, DFDs, UML diagrams, and API specifications) to guide full-stack implementation.
 
-### Event Management System
-*A comprehensive scheduling and resource allocation software.*
-* **Tech:** Java
-* **Details:** Developed a core Java application to handle event scheduling, attendee tracking, and resource management.
+### 4. Church Financial Management System *(Freelance Client Work)*
+*Nov 2025 – May 2026 | C#, ASP.NET Core Razor Pages, Supabase, Android WebView*
+- Engineered a cross-platform financial tracking and accounting system for **Adelina Christian Church** to manage budgets, daily disbursements, fund allocations, and digital reports.
+- Delivered automated cash flow calculations, audit-ready reporting, and strict type-safe data integrity across web and mobile.
 
-### AI Chatbot Integration
-*An intelligent chatbot implementation for automated responses.*
-* **Details:** Integrated an AI-driven chatbot to handle user queries and streamline communication.
-* 
-## Education & Certifications
-* **Polytechnic University of the Philippines - Binan Campus:** Bachelor of Science in Information Technology (Expected 2027). Active member of the AWS Cloud Club.
-* **Harvard University (CS50):** Introduction to Artificial Intelligence with Python.
+---
+
+## Education & Honors
+- **Bachelor of Science in Information Technology** — *Polytechnic University of the Philippines – Biñan Campus* (2023 – Present | Expected Graduation: 2027)
+  - **Academic Honors:** 5× President’s Lister (AY 2023–2026), 1× Dean’s Lister (AY 2023–2024)
+  - **Organizations:** Active Member, AWS Cloud Club – PUP Biñan
+
+---
+
+## Connect with Me
+- **Email:** riverakenethjames@gmail.com
+- **GitHub:** [github.com/Kenethrivera](https://github.com/Kenethrivera)
